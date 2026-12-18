@@ -1,0 +1,6 @@
+{
+  "title": "Fast Build by Valdez.dev",
+  "type": "tool",
+  "tags": ["build", "fun"],
+  "ignore": ["*.md"]
+}
